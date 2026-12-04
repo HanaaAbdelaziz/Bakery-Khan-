@@ -1,0 +1,245 @@
+@layer theme, base, components, utilities;
+
+/* ---------- base ---------- */
+html { 
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+   }
+body {
+  margin: 0;
+  background: #fffaf4;
+  color: #2a1710;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden; }
+main section { 
+  overflow-x: clip; 
+}
+h1, h2, h3 { 
+  text-wrap: balance; 
+}
+button, label, .btn { 
+  cursor: pointer; 
+}
+:focus-visible { 
+  outline: 3px solid #ffb35c; 
+  outline-offset: 3px; 
+  border-radius: 8px; }
+:root { 
+  --muted: #6f5a50; 
+  --brand: #f7861d; 
+}
+
+/* ---------- keyframes ---------- */
+@keyframes float { 
+  0%,100% { transform: translateY(0) } 
+  50% { transform: translateY(-16px) } 
+}
+@keyframes float2 { 
+  0%,100% { transform: translateY(0) rotate(0) } 
+  50% { transform: translateY(12px) rotate(3deg) } }
+@keyframes spinslow { 
+  to { transform: rotate(360deg) } 
+}
+@keyframes ring { 
+  0% { transform: scale(1); opacity: .55 } 
+  100% { transform: scale(1.9); opacity: 0 } }
+@keyframes wiggle { 
+  0%,100% { transform: rotate(0) } 
+  25% { transform: rotate(-12deg) } 
+  75% { transform: rotate(12deg) } 
+}
+@keyframes wordin { 
+  from { opacity: 0; transform: translateY(60%) rotate(4deg) } 
+  to { opacity: 1; transform: none } }
+@keyframes fall { 
+  0% { transform: translateY(-10vh) rotate(0); opacity: 0 } 
+  10% { opacity: .9 } 
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0 } }
+@keyframes sweep { 
+  from { transform: translateX(-120%) skewX(-20deg) } 
+  to { transform: translateX(260%) skewX(-20deg) } }
+@keyframes reveal-up { 
+  from { opacity: 0; translate: 0 34px } 
+  to { opacity: 1; translate: 0 0 } }
+@keyframes reveal-zoom { 
+  from { opacity: 0; scale: .9 } 
+  to { opacity: 1; scale: 1 } }
+@keyframes loader-out { 
+  to { opacity: 0; visibility: hidden } }
+
+
+/* ---------- animation ---------- */
+.animate-float { 
+  animation: float 6s ease-in-out infinite; 
+}
+.animate-float2 { 
+  animation: float2 7s ease-in-out infinite; 
+}
+.animate-spinslow { 
+  animation: spinslow 40s linear infinite; 
+}
+.animate-ring { 
+  animation: ring 2s ease-out infinite; 
+}
+.animate-wiggle { 
+  animation: wiggle 1.4s ease-in-out infinite; 
+}
+
+/* ---------- navigation ---------- */
+.nav-link { 
+  position: relative; 
+  padding: .35rem 0; 
+  font-weight: 500; 
+  font-size: .9rem; 
+  color: #3b2a22; 
+  transition: color .25s; 
+}
+.nav-link::after { 
+  content: ""; 
+  position: absolute; 
+  left: 0; right: 0; bottom: -2px; 
+  height: 2px; border-radius: 2px; 
+  background: var(--brand); 
+  transform: scaleX(0); 
+  transform-origin: left; 
+  transition: transform .3s; 
+}
+.nav-link:hover { 
+  color: var(--brand); 
+}
+.nav-link:hover::after { 
+  transform: scaleX(1); 
+}
+
+
+/* ---------- buttons ---------- */
+.btn { 
+  position: relative; 
+  overflow: hidden; 
+  display: inline-flex; 
+  align-items: center; 
+  gap: .6rem; 
+  font-weight: 600; 
+  border-radius: 999px; 
+  transition: transform .25s, box-shadow .25s, background .25s; isolation: isolate; 
+}
+.btn:hover { 
+  transform: translateY(-3px); 
+}
+.btn:active { 
+  transform: translateY(0) scale(.97); 
+}
+.btn::after { 
+  content: ""; 
+  position: absolute; 
+  top: 0; bottom: 0; left: 0; 
+  width: 40%; 
+  
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent); 
+  transform: translateX(-120%) skewX(-20deg); z-index: -1; }
+.btn:hover::after { animation: sweep .8s ease; 
+}
+.btn .arrow { 
+  transition: transform .25s; 
+}
+.btn:hover .arrow { 
+  transform: translateX(4px); 
+}
+
+/* ---------- hero ---------- */
+.word { 
+  display: inline-block; 
+  opacity: 0; 
+  animation: wordin .8s cubic-bezier(.2,.8,.2,1) forwards; 
+  animation-delay: var(--w, 0s); }
+.sprinkle { 
+  position: absolute; 
+  top: 0; 
+  width: 6px; 
+  border-radius: 4px; 
+  opacity: 0; 
+  animation: fall linear infinite; 
+}
+.hero-mask { border-radius: 58% 42% 55% 45% / 48% 52% 48% 52%; }
+
+/* ---------- cards ---------- */
+.lift { 
+  transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
+.lift:hover { 
+  transform: translateY(-10px); box-shadow: 0 24px 50px -18px rgba(90,44,28,.35); }
+.zoom-img img { 
+  transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+.zoom-img:hover img { 
+  transform: scale(1.1); }
+
+/* team */
+.team-social { 
+  opacity: 0; 
+  transform: scale(.4) translateY(10px); 
+  transition: opacity .35s, transform .35s cubic-bezier(.3,1.6,.5,1); 
+}
+.team-card:hover .team-social, .team-card:focus-within .team-social { 
+  opacity: 1; 
+  transform: none; 
+}
+.team-card:hover .team-social:nth-child(2), .team-card:focus-within .team-social:nth-child(2) { 
+  transition-delay: .06s; }
+.team-card:hover .team-social:nth-child(3), .team-card:focus-within .team-social:nth-child(3) { 
+  transition-delay: .12s; }
+
+
+/* ---------- lightbox + video ---------- */
+.lb { 
+  display: none; 
+  position: fixed; 
+  inset: 0; z-index: 150; 
+  align-items: center; 
+  justify-content: center; 
+  padding: 1rem; 
+  background: rgba(0,0,0,.85); 
+  backdrop-filter: blur(4px); 
+}
+.lb:target { 
+  display: flex; 
+}
+.lb-btn { 
+  position: absolute; 
+  z-index: 10; 
+  width: 2.75rem; 
+  height: 2.75rem; 
+  display: grid; 
+  place-items: center; 
+  border-radius: 999px; 
+  color: #fff; 
+  background: rgba(255,255,255,.1); 
+  transition: background .25s; 
+}
+.lb-btn:hover { 
+  background: rgba(255,255,255,.25); 
+}
+
+/* contact map */
+.map-grid::before { 
+  content: ""; 
+  position: absolute; 
+  inset: 0; 
+  background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); 
+  background-size: 34px 34px; }
+
+/* ---------- page load + scroll effects ---------- */
+#loader { 
+  animation: loader-out .6s ease 1.1s forwards; 
+}
+#home .reveal { 
+  animation: reveal-up .9s cubic-bezier(.2,.7,.2,1) both; 
+  animation-delay: var(--d, 0s); }
+#home .reveal.zoom { 
+  animation-name: reveal-zoom; 
+}
+/* ---------- mobile menu ---------- */
+#menuClose { display: none; }
+@media (max-width: 1023px) {
+  #mobile-nav:target { grid-template-rows: 1fr !important; }
+  header:has(#mobile-nav:target) #menuOpen { display: none !important; }
+  header:has(#mobile-nav:target) #menuClose { display: grid !important; }
+}

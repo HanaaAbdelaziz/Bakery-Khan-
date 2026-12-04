@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bakery Khan</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    --color-cocoa-950: #241009;
+    --color-cocoa-900: #321710;
+    --color-cocoa-700: #5a2c1c;
+    --color-brand-50: #fff7ed;
+    --color-brand-100: #ffedd5;
+    --color-brand-400: #ffa13d;
+    --color-brand-500: #f7861d;
+    --color-brand-600: #e86f0b;
+  }
+</style>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="loader" class="fixed inset-0 z-[200] bg-cocoa-900 grid place-items-center">
+  <div class="text-center">
+    <i class="fa-solid fa-cake-candles text-brand-500 animate-float text-[64px]"></i>
+    <p class="mt-3 text-white font-semibold tracking-wide">Bakery<span class="text-brand-500"> Khan</span></p>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-[76px] flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2 text-2xl font-bold tracking-tight text-cocoa-900">
+      <i class="fa-solid fa-cake-candles text-brand-500 text-[36px]"></i>
+      <span>Bakery<span class="text-brand-500"> Khan</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8" aria-label="Main">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#team" class="nav-link">Team</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <button class="hidden sm:grid w-10 h-10 place-items-center rounded-full text-cocoa-900 hover:bg-brand-50 hover:text-brand-600 transition" aria-label="Search"><i class="fa-solid fa-magnifying-glass text-[20px]"></i></button>
+      <a href="#menu" class="btn hidden sm:inline-flex bg-brand-500 hover:bg-brand-600 text-white text-sm px-5 py-2.5 shadow-lg shadow-brand-500/30">Order Now <i class="fa-solid fa-arrow-right arrow text-[16px]"></i></a>
+      <a id="menuOpen" href="#mobile-nav" class="lg:hidden w-10 h-10 grid place-items-center rounded-full text-cocoa-900 hover:bg-brand-50" aria-label="Open menu"><i class="fa-solid fa-bars text-[20px]"></i></a>
+      <a id="menuClose" href="#menu-closed" class="lg:hidden w-10 h-10 place-items-center rounded-full text-cocoa-900 hover:bg-brand-50" aria-label="Close menu"><i class="fa-solid fa-xmark text-[20px]"></i></a>
+    </div>
+  </div>
+  <div id="mobile-nav" class="lg:hidden grid grid-rows-[0fr] transition-[grid-template-rows] duration-500">
+    <div class="overflow-hidden">
+      <nav class="px-4 sm:px-6 pb-5 pt-1 flex flex-col gap-1 border-t border-brand-100">
+        <a href="#home" class="py-2.5 font-medium">Home</a>
+        <a href="#about" class="py-2.5 font-medium">About</a>
+        <a href="#menu" class="py-2.5 font-medium">Menu</a>
+        <a href="#gallery" class="py-2.5 font-medium">Gallery</a>
+        <a href="#team" class="py-2.5 font-medium">Team</a>
+        <a href="#contact" class="py-2.5 font-medium">Contact</a>
+        <a href="#menu" class="btn bg-brand-500 text-white justify-center px-5 py-3 mt-2">Order Now <i class="fa-solid fa-arrow-right text-[16px]"></i></a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="relative bg-cocoa-900 text-white overflow-hidden">
+  <div class="absolute inset-0 bg-[radial-gradient(60%_80%_at_85%_40%,rgba(247,134,29,.28),transparent_70%)]"></div>
+  <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+    <i class="sprinkle" style="left:32%;height:14px;background:#f7861d;animation-duration:10s;animation-delay:-12s"></i>
+    <i class="sprinkle" style="left:63%;height:12px;background:#ffd3a1;animation-duration:10s;animation-delay:-2s"></i>
+    <i class="sprinkle" style="left:4%;height:16px;background:#ff8fab;animation-duration:17s;animation-delay:-9s"></i>
+    <i class="sprinkle" style="left:48%;height:14px;background:#9be08d;animation-duration:11s;animation-delay:-3s"></i>
+    <i class="sprinkle" style="left:39%;height:20px;background:#ff8fab;animation-duration:14s;animation-delay:-2s"></i>
+    <i class="sprinkle" style="left:79%;height:15px;background:#ffffff;animation-duration:15s;animation-delay:-16s"></i>
+    <i class="sprinkle" style="left:22%;height:13px;background:#9be08d;animation-duration:13s;animation-delay:-8s"></i>
+    <i class="sprinkle" style="left:7%;height:11px;background:#f7861d;animation-duration:9s;animation-delay:-14s"></i>
+    <i class="sprinkle" style="left:84%;height:17px;background:#ff8fab;animation-duration:14s;animation-delay:-4s"></i>
+    <i class="sprinkle" style="left:27%;height:20px;background:#ffd3a1;animation-duration:16s;animation-delay:-8s"></i>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-24 md:pt-12 md:pb-28 grid lg:grid-cols-[1.05fr_.95fr] gap-10 items-center">
+    <div>
+      <p class="reveal flex items-center gap-3 text-xs sm:text-sm font-semibold uppercase tracking-[.18em] text-white/90">
+        <span class="h-px w-10 bg-brand-500"></span>Freshly baked, always delicious<span class="h-px w-10 bg-brand-500 hidden sm:block"></span>
+      </p>
+      <h1 class="mt-6 text-5xl sm:text-6xl xl:text-7xl font-extrabold leading-[1.05] tracking-tight">
+        <span class="block"><span class="word" style="--w:.2s">Sweet</span> <span class="word" style="--w:.35s">Moments</span></span>
+        <span class="block text-brand-500"><span class="word" style="--w:.55s">Start</span> <span class="word" style="--w:.7s">Here</span></span>
+      </h1>
+      <p class="reveal mt-6 max-w-md text-lg text-white/85 leading-relaxed" style="--d:.9s">Discover the perfect blend of taste and freshness with our handcrafted baked goods.</p>
+      <div class="reveal mt-9 flex flex-wrap items-center gap-6" style="--d:1.1s">
+        <a href="#menu" class="btn bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 shadow-xl shadow-brand-500/30">Order Now <i class="fa-solid fa-arrow-right arrow text-[16px]"></i></a>
+        <a href="#video" class="group flex items-center gap-3 font-semibold">
+          <span class="relative w-14 h-14 rounded-full border-2 border-white/80 grid place-items-center group-hover:bg-white group-hover:text-cocoa-900 transition">
+            <span class="absolute inset-0 rounded-full border-2 border-brand-500 animate-ring"></span>
+            <i class="fa-solid fa-play ml-0.5 text-[20px]"></i>
+          </span>Watch Video
+        </a>
+      </div>
+    </div>
+
+    <div class="relative justify-self-center w-full max-w-[420px] lg:justify-self-end lg:mr-6">
+      <div class="absolute -inset-8 rounded-full border border-dashed border-brand-500/50 animate-spinslow"></div>
+      <div class="absolute -inset-2 rounded-full bg-brand-500/20 blur-3xl"></div>
+      <div class="relative animate-float">
+        <div class="reveal zoom hero-mask overflow-hidden border-[6px] border-brand-500/90 shadow-2xl shadow-black/40" style="--d:.5s">
+          <img src="img/hreo1.webp" alt="Chocolate drip cake topped with strawberries and blueberries" class="w-full aspect-[6/7] object-cover" width="459" height="537">
+        </div>
+      </div>
+      <div class="absolute -left-4 sm:-left-10 bottom-10 bg-white text-cocoa-900 rounded-2xl px-4 py-3 shadow-xl flex items-center gap-3 animate-float2">
+        <span class="w-10 h-10 grid place-items-center rounded-full bg-brand-100 text-brand-600"><i class="fa-regular fa-face-smile text-[20px]"></i></span>
+        <span><span class="block text-[11px] text-cocoa-700/70 leading-none">Happy Customers</span><span class="block text-xl font-bold leading-tight">+500</span></span>
+      </div>
+    </div>
+  </div>
+
+  <svg class="absolute bottom-0 left-0 w-full h-24 md:h-32" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70C240 20 480 110 760 80S1220 10 1440 60V120H0z" fill="#f7861d"/>
+    <path d="M0 90C260 50 520 120 800 100S1240 40 1440 85V120H0z" fill="#fffaf4"/>
+  </svg>
+</section>
+
+<!-- POPULAR ITEMS -->
+<section id="menu" class="pt-14 pb-20 md:pb-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-xl mx-auto">
+      <p class="inline-flex items-center gap-3 text-sm font-semibold text-cocoa-800"><span class="h-px w-8 bg-brand-500"></span>Our Popular Items<span class="h-px w-8 bg-brand-500"></span></p>
+      <h2 class="mt-2 text-3xl md:text-4xl font-bold">Delicious Bakes for <span class="text-brand-500">Every Mood</span></h2>
+      <p class="mt-3 text-[var(--muted)]">From classic favorites to unique creations, our bakery has something special for everyone.</p>
+    </div>
+
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="lift bg-white rounded-2xl p-3 shadow-sm">
+        <div class="zoom-img rounded-xl overflow-hidden aspect-[6/5]"><img src="img/p1.webp" alt="Butter croissant" class="w-full h-full object-cover" loading="lazy"></div>
+        <div class="text-center pt-4 pb-3"><h3 class="font-semibold">Butter Croissant</h3><p class="text-brand-600 font-bold mt-1">$3.50</p>
+          <a href="#contact" class="btn mt-3 bg-brand-500 hover:bg-brand-600 text-white text-sm px-5 py-2"><i class="fa-solid fa-cart-shopping text-[16px]"></i><span>Add to Cart</span></a></div>
+      </article>
+      <article class="lift bg-white rounded-2xl p-3 shadow-sm">
+        <div class="zoom-img rounded-xl overflow-hidden aspect-[6/5]"><img src="img/p2.webp" alt="Chocolate cupcake" class="w-full h-full object-cover" loading="lazy"></div>
+        <div class="text-center pt-4 pb-3"><h3 class="font-semibold">Chocolate Cupcake</h3><p class="text-brand-600 font-bold mt-1">$3.99</p>
+          <a href="#contact" class="btn mt-3 bg-brand-500 hover:bg-brand-600 text-white text-sm px-5 py-2"><i class="fa-solid fa-cart-shopping text-[16px]"></i><span>Add to Cart</span></a></div>
+      </article>
+      <article class="lift bg-white rounded-2xl p-3 shadow-sm">
+        <div class="zoom-img rounded-xl overflow-hidden aspect-[6/5]"><img src="img/p3.webp" alt="Fruit tart" class="w-full h-full object-cover" loading="lazy"></div>
+        <div class="text-center pt-4 pb-3"><h3 class="font-semibold">Fruit Tart</h3><p class="text-brand-600 font-bold mt-1">$5.99</p>
+          <a href="#contact" class="btn mt-3 bg-brand-500 hover:bg-brand-600 text-white text-sm px-5 py-2"><i class="fa-solid fa-cart-shopping text-[16px]"></i><span>Add to Cart</span></a></div>
+      </article>
+      <article class="lift bg-white rounded-2xl p-3 shadow-sm">
+        <div class="zoom-img rounded-xl overflow-hidden aspect-[6/5]"><img src="img/p4.webp" alt="Red velvet cake slice" class="w-full h-full object-cover" loading="lazy"></div>
+        <div class="text-center pt-4 pb-3"><h3 class="font-semibold">Red Velvet Cake</h3><p class="text-brand-600 font-bold mt-1">$5.99</p>
+          <a href="#contact" class="btn mt-3 bg-brand-500 hover:bg-brand-600 text-white text-sm px-5 py-2"><i class="fa-solid fa-cart-shopping text-[16px]"></i><span>Add to Cart</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="pb-20 md:pb-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="bg-brand-50/70 rounded-[2rem] p-6 md:p-10 grid md:grid-cols-[.9fr_1.1fr] gap-10 items-center overflow-hidden">
+      <div class="relative">
+        <div class="absolute -inset-3 rounded-[2rem] rounded-br-[6rem] bg-brand-500/90 rotate-3"></div>
+        <div class="relative rounded-[2rem] rounded-br-[6rem] overflow-hidden zoom-img"><img src="img/about.webp" alt="Baker dusting flour over dough" class="w-full aspect-[5/4] md:aspect-[5/6] object-cover" loading="lazy"></div>
+      </div>
+      <div>
+        <p class="text-brand-600 font-semibold flex items-center gap-2">About Bakery Khan <span class="inline-block animate-wiggle">✦</span></p>
+        <h2 class="mt-2 text-3xl md:text-4xl font-bold leading-tight">Baked with Passion,<br>Served with Care</h2>
+        <p class="mt-4 text-[var(--muted)] leading-relaxed">At Bakery Khan, we believe every bite should bring happiness. Our bakers use the finest ingredients to create delicious treats for your special moments.</p>
+        <ul class="mt-5 grid sm:grid-cols-2 gap-2 text-sm font-medium">
+          <li class="flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-brand-500 text-white grid place-items-center"><i class="fa-solid fa-check text-[12px]"></i></span>Baked fresh every morning</li>
+          <li class="flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-brand-500 text-white grid place-items-center"><i class="fa-solid fa-check text-[12px]"></i></span>Natural ingredients only</li>
+          <li class="flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-brand-500 text-white grid place-items-center"><i class="fa-solid fa-check text-[12px]"></i></span>Custom cakes on request</li>
+          <li class="flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-brand-500 text-white grid place-items-center"><i class="fa-solid fa-check text-[12px]"></i></span>Local delivery in 60 min</li>
+        </ul>
+        <a href="#team" class="btn mt-7 bg-cocoa-900 hover:bg-cocoa-700 text-white px-7 py-3.5">Learn More <i class="fa-solid fa-arrow-right arrow text-[16px]"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS-NUMBER -->
+<section class="relative overflow-hidden bg-linear-to-r from-brand-500 via-brand-600 to-cocoa-700 text-white">
+  <div class="absolute -top-20 -left-16 w-64 h-64 rounded-full bg-white/10"></div>
+  <div class="absolute -bottom-24 right-0 w-80 h-80 rounded-full bg-black/10"></div>
+  <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-14 grid grid-cols-2 md:grid-cols-4 gap-y-10 text-center">
+    <div><p class="text-4xl md:text-5xl font-extrabold tabular-nums">+500</p><p class="mt-1 text-white/85">Happy Customers</p></div>
+<div><p class="text-4xl md:text-5xl font-extrabold tabular-nums">+1000</p><p class="mt-1 text-white/85">Cakes Baked</p></div>
+<div><p class="text-4xl md:text-5xl font-extrabold tabular-nums">+50</p><p class="mt-1 text-white/85">Signature Recipes</p></div>
+<div><p class="text-4xl md:text-5xl font-extrabold tabular-nums">+10</p><p class="mt-1 text-white/85">Year of Baking</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center">
+      <p class="inline-flex items-center gap-3 text-sm font-semibold text-cocoa-800"><span class="h-px w-8 bg-brand-500"></span>Our Bakery Gallery<span class="h-px w-8 bg-brand-500"></span></p>
+      <h2 class="mt-2 text-3xl md:text-4xl font-bold">A Taste of Our <span class="text-brand-500">Creations</span></h2>
+      <p class="mt-3 text-[var(--muted)]">Explore our delicious bakes, crafted with love.</p>
+    </div>
+    <div class="mt-10 grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
+      <a href="#" class="zoom-img rounded-2xl overflow-hidden aspect-[6/5] relative group"><img src="img/g1.webp" alt="Vanilla cupcakes" class="w-full h-full object-cover" loading="lazy"><span class="absolute inset-0 bg-cocoa-900/0 group-hover:bg-cocoa-900/35 transition grid place-items-center"><i class="fa-solid fa-magnifying-glass text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition text-[32px]"></i></span></a>
+      <a href="#" class="zoom-img rounded-2xl overflow-hidden aspect-[6/5] relative group"><img src="img/g2.webp" alt="Golden croissants" class="w-full h-full object-cover" loading="lazy"><span class="absolute inset-0 bg-cocoa-900/0 group-hover:bg-cocoa-900/35 transition grid place-items-center"><i class="fa-solid fa-magnifying-glass text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition text-[32px]"></i></span></a>
+      <a href="#" class="zoom-img rounded-2xl overflow-hidden aspect-[6/5] relative group"><img src="img/g3.webp" alt="Colorful macarons" class="w-full h-full object-cover" loading="lazy"><span class="absolute inset-0 bg-cocoa-900/0 group-hover:bg-cocoa-900/35 transition grid place-items-center"><i class="fa-solid fa-magnifying-glass text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition text-[32px]"></i></span></a>
+      <a href="#" class="zoom-img rounded-2xl overflow-hidden aspect-[6/5] relative group"><img src="img/g4.webp" alt="Chocolate chip cookies" class="w-full h-full object-cover" loading="lazy"><span class="absolute inset-0 bg-cocoa-900/0 group-hover:bg-cocoa-900/35 transition grid place-items-center"><i class="fa-solid fa-magnifying-glass text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition text-[32px]"></i></span></a>
+      <a href="#" class="zoom-img rounded-2xl overflow-hidden aspect-[6/5] relative group"><img src="img/g5.webp" alt="Cream cake with strawberries" class="w-full h-full object-cover" loading="lazy"><span class="absolute inset-0 bg-cocoa-900/0 group-hover:bg-cocoa-900/35 transition grid place-items-center"><i class="fa-solid fa-magnifying-glass text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition text-[32px]"></i></span></a>
+      <a href="#" class="zoom-img rounded-2xl overflow-hidden aspect-[6/5] relative group"><img src="img/g6.webp" alt="Glazed donuts" class="w-full h-full object-cover" loading="lazy"><span class="absolute inset-0 bg-cocoa-900/0 group-hover:bg-cocoa-900/35 transition grid place-items-center"><i class="fa-solid fa-magnifying-glass text-white opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition text-[32px]"></i></span></a>
+    </div>
+    <div class="text-center mt-10"><a href="#gallery" class="btn bg-cocoa-900 hover:bg-cocoa-700 text-white text-sm px-7 py-3">View More Gallery <i class="fa-solid fa-arrow-right arrow text-[16px]"></i></a></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="pb-20 md:pb-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center">
+      <p class="inline-flex items-center gap-3 text-sm font-semibold text-cocoa-800"><span class="h-px w-8 bg-brand-500"></span>Meet Our Bakers<span class="h-px w-8 bg-brand-500"></span></p>
+      <h2 class="mt-2 text-3xl md:text-4xl font-bold">Our <span class="text-brand-500">Creative</span> Team</h2>
+      <p class="mt-3 text-[var(--muted)]">An elite group of the best pastry experts.</p>
+    </div>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <article class="team-card group lift bg-white rounded-3xl overflow-hidden shadow-sm" tabindex="0">
+        <div class="relative h-64">
+          <img src="img/c1.webp" alt="Ahmed Mohamed" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 flex items-center justify-center gap-3 bg-cocoa-900/0 group-hover:bg-cocoa-900/50 transition">
+            <a href="#" aria-label="Facebook" class="team-social w-10 h-10 rounded-full bg-white text-orange-500 grid place-items-center"><i class="fa-brands fa-facebook-f text-[16px]"></i></a>
+            <a href="#" aria-label="Instagram" class="team-social w-10 h-10 rounded-full bg-white text-orange-500 grid place-items-center"><i class="fa-brands fa-instagram text-[16px]"></i></a>
+            <a href="#" aria-label="LinkedIn" class="team-social w-10 h-10 rounded-full bg-white text-orange-500 grid place-items-center"><i class="fa-brands fa-linkedin-in text-[16px]"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center"><h3 class="font-bold">Ahmed Mohamed</h3><p class="text-sm font-medium text-orange-500">Head Baker</p><p class="mt-1 text-xs text-[var(--muted)]">10 years of experience in artisan bread</p></div>
+      </article>
+
+      <article class="team-card group lift bg-white rounded-3xl overflow-hidden shadow-sm" tabindex="0">
+        <div class="relative h-64">
+          <img src="img/team2.webp" alt="Sara Ahmed" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 flex items-center justify-center gap-3 bg-cocoa-900/0 group-hover:bg-cocoa-900/50 transition">
+            <a href="#" aria-label="Facebook" class="team-social w-10 h-10 rounded-full bg-white text-pink-500 grid place-items-center"><i class="fa-brands fa-facebook-f text-[16px]"></i></a>
+            <a href="#" aria-label="Instagram" class="team-social w-10 h-10 rounded-full bg-white text-pink-500 grid place-items-center"><i class="fa-brands fa-instagram text-[16px]"></i></a>
+            <a href="#" aria-label="LinkedIn" class="team-social w-10 h-10 rounded-full bg-white text-pink-500 grid place-items-center"><i class="fa-brands fa-linkedin-in text-[16px]"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center"><h3 class="font-bold">Sara Ahmed</h3><p class="text-sm font-medium text-pink-500">Pastry Chef</p><p class="mt-1 text-xs text-[var(--muted)]">Specialized in macarons and tarts</p></div>
+      </article>
+
+      <article class="team-card group lift bg-white rounded-3xl overflow-hidden shadow-sm" tabindex="0">
+        <div class="relative h-64">
+          <img src="img/team3.webp" alt="Mohamed Ali" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 flex items-center justify-center gap-3 bg-cocoa-900/0 group-hover:bg-cocoa-900/50 transition">
+            <a href="#" aria-label="Facebook" class="team-social w-10 h-10 rounded-full bg-white text-emerald-600 grid place-items-center"><i class="fa-brands fa-facebook-f text-[16px]"></i></a>
+            <a href="#" aria-label="Instagram" class="team-social w-10 h-10 rounded-full bg-white text-emerald-600 grid place-items-center"><i class="fa-brands fa-instagram text-[16px]"></i></a>
+            <a href="#" aria-label="LinkedIn" class="team-social w-10 h-10 rounded-full bg-white text-emerald-600 grid place-items-center"><i class="fa-brands fa-linkedin-in text-[16px]"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center"><h3 class="font-bold">Mohamed Ali</h3><p class="text-sm font-medium text-emerald-600">Cake Designer</p><p class="mt-1 text-xs text-[var(--muted)]">Expert in custom wedding cakes</p></div>
+      </article>
+
+      <article class="team-card group lift bg-white rounded-3xl overflow-hidden shadow-sm" tabindex="0">
+        <div class="relative h-64">
+          <img src="img/team4.webp" alt="Noura Khaled" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 flex items-center justify-center gap-3 bg-cocoa-900/0 group-hover:bg-cocoa-900/50 transition">
+            <a href="#" aria-label="Facebook" class="team-social w-10 h-10 rounded-full bg-white text-amber-800 grid place-items-center"><i class="fa-brands fa-facebook-f text-[16px]"></i></a>
+            <a href="#" aria-label="Instagram" class="team-social w-10 h-10 rounded-full bg-white text-amber-800 grid place-items-center"><i class="fa-brands fa-instagram text-[16px]"></i></a>
+            <a href="#" aria-label="LinkedIn" class="team-social w-10 h-10 rounded-full bg-white text-amber-800 grid place-items-center"><i class="fa-brands fa-linkedin-in text-[16px]"></i></a>
+          </div>
+        </div>
+        <div class="p-5 text-center"><h3 class="font-bold">Noura Khaled</h3><p class="text-sm font-medium text-amber-800">Cookie Artist</p><p class="mt-1 text-xs text-[var(--muted)]">Specialized in cookie decoration</p></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-cocoa-950 text-white py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center">
+      <p class="inline-flex items-center gap-3 text-sm font-semibold text-white/90"><span class="h-px w-8 bg-brand-500"></span>Get in Touch<span class="h-px w-8 bg-brand-500"></span></p>
+      <h2 class="mt-2 text-3xl md:text-4xl font-bold">Order a <span class="text-brand-500">Custom Cake</span></h2>
+    </div>
+    <div class="mt-12 grid lg:grid-cols-2 gap-8">
+      <form action="#" class="bg-white/5 border border-white/10 rounded-3xl p-6 md:p-8 space-y-4">
+        <h3 class="text-xl font-semibold">Contact Us</h3>
+        <div><label for="cName" class="sr-only">Full name</label><input id="cName" name="name" required placeholder="Full Name" class="w-full rounded-xl bg-white/10 border border-transparent px-4 py-3 placeholder:text-white/50 focus:outline-none focus:border-brand-500 focus:bg-white/15 transition"></div>
+        <div><label for="cEmail" class="sr-only">Email address</label><input id="cEmail" name="email" type="email" required placeholder="Email Address" class="w-full rounded-xl bg-white/10 border border-transparent px-4 py-3 placeholder:text-white/50 focus:outline-none focus:border-brand-500 focus:bg-white/15 transition"></div>
+        <div><label for="cMsg" class="sr-only">Message</label><textarea id="cMsg" name="message" rows="4" required placeholder="Tell us about your cake or order" class="w-full rounded-xl bg-white/10 border border-transparent px-4 py-3 placeholder:text-white/50 focus:outline-none focus:border-brand-500 focus:bg-white/15 transition resize-none"></textarea></div>
+        <button type="submit" class="btn w-full justify-center bg-brand-500 hover:bg-brand-600 text-white py-3.5"><i class="fa-solid fa-paper-plane text-[16px]"></i><span>Send Message</span></button>
+      </form>
+      <div class="space-y-6">
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6 md:p-8">
+          <h3 class="text-xl font-semibold mb-5">Contact Information</h3>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-xl bg-brand-500/20 text-brand-400 grid place-items-center"><i class="fa-solid fa-location-dot text-[20px]"></i></span><span><span class="block text-white/60 text-xs">Address</span>123 Sweet Street, Nasr City</span></li>
+            <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-xl bg-brand-500/20 text-brand-400 grid place-items-center"><i class="fa-solid fa-phone text-[20px]"></i></span><span><span class="block text-white/60 text-xs">Phone</span>+20 (110) 123-4567</span></li>
+            <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-xl bg-brand-500/20 text-brand-400 grid place-items-center"><i class="fa-solid fa-envelope text-[20px]"></i></span><span><span class="block text-white/60 text-xs">Email</span>hello@bakeryKhan</span></li>
+          </ul>
+        </div>
+               <div class="map-grid relative h-64 rounded-3xl bg-linear-to-br from-cocoa-700 via-cocoa-900 to-brand-600/80 overflow-hidden grid place-items-center border border-white/15 shadow-2xl shadow-black/40">
+          <div class="absolute -top-10 -right-10 w-44 h-44 rounded-full bg-brand-500/25 blur-2xl"></div>
+          <span class="absolute w-24 h-24 rounded-full bg-brand-500/30 animate-ring"></span>
+          <span class="relative w-14 h-14 rounded-full bg-brand-500 grid place-items-center shadow-xl shadow-brand-500/50 ring-4 ring-white/20 animate-float"><i class="fa-solid fa-location-dot text-white text-[24px]"></i></span>
+          <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl px-4 py-3 text-xs">
+            <span class="flex items-center gap-2 font-semibold text-white"><i class="fa-solid fa-store text-brand-400 text-[16px]"></i>Bakery Khan, Nasr City</span>
+            <span class="text-white/80">Open daily · 7:00 AM – 9:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-cocoa-950 text-white/70 border-t border-white/10">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-wrap items-center justify-between gap-4 text-sm">
+    <p>© 2026 Bakery Khan. All rights reserved.</p>
+    <div class="flex items-center gap-4">
+      <a href="#" aria-label="Facebook" class="hover:text-brand-400 hover:-translate-y-0.5 transition"><i class="fa-brands fa-facebook-f text-[16px]"></i></a>
+      <a href="#" aria-label="Instagram" class="hover:text-brand-400 hover:-translate-y-0.5 transition"><i class="fa-brands fa-instagram text-[16px]"></i></a>
+      <a href="#" aria-label="LinkedIn" class="hover:text-brand-400 hover:-translate-y-0.5 transition"><i class="fa-brands fa-linkedin-in text-[16px]"></i></a>
+      <a href="#" aria-label="YouTube" class="hover:text-brand-400 hover:-translate-y-0.5 transition"><i class="fa-brands fa-youtube text-[16px]"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<a href="#home" class="fixed right-4 bottom-4 z-[100] w-12 h-12 rounded-full bg-brand-500 text-white grid place-items-center shadow-xl shadow-brand-500/40 hover:bg-brand-600" aria-label="Back to top"><i class="fa-solid fa-chevron-up text-[20px]"></i></a>
+
+
+
+<!-- VIDEO -->
+<div id="video" class="lb" role="dialog" aria-label="Video">
+  <a href="#home" class="absolute inset-0" aria-label="Close"></a>
+  <a href="#home" class="lb-btn top-4 right-4" aria-label="Close"><i class="fa-solid fa-xmark text-[20px]"></i></a>
+  <div class="relative w-full max-w-3xl aspect-video rounded-2xl overflow-hidden bg-cocoa-900">
+    <video class="w-full h-full" controls preload="none" poster="img/hreo1.webp"><source src="video/video.mp4" type="video/mp4"></video>
+  </div>
+</div>
+
+</body>
+</html>
